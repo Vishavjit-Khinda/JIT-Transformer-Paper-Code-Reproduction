@@ -176,34 +176,10 @@ After training completion, the following files are generated:
    - Created `dataset.py` to convert UCI data to required parquet format
    - Original repository lacked data preprocessing scripts
 
-## 📚 Citation
-
-If you use this code in your research, please cite the original paper:
-
-```bibtex
-@article{benali2024jit,
-  title={Just In Time Transformers for Household Energy Consumption Forecasting},
-  author={Benali, et al.},
-  journal={arXiv preprint arXiv:2410.16881},
-  year={2024}
-}
-```
-
-**Dataset Citation:**
-```bibtex
-@misc{hebrail2012household,
-  author = {Hebrail, Georges and Berard, Alice},
-  title = {Individual Household Electric Power Consumption},
-  year = {2012},
-  publisher = {UCI Machine Learning Repository},
-  url = {https://archive.ics.uci.edu/dataset/235}
-}
-```
-
 ## 🙏 Acknowledgments
 
-- Original paper authors: Benali et al.
-- UCI Machine Learning Repository for the household power consumption dataset
+- ["Just In Time Transformers for Household Energy Consumption Forecasting"](https://arxiv.org/abs/2410.16881)
+- [Individual Household Electric Power Consumption Dataset](https://archive.ics.uci.edu/dataset/235)
 
 ## 📧 Contact
 
